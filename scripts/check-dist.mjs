@@ -37,9 +37,11 @@ await walk(root)
 const broken = []
 const mismatchedVersions = []
 const analyticsFailures = []
+const internalCopy = /(?:管理端|值班人|收件人|个人通知渠道|审核后台|推送密钥)|(?:发给|送至|推送给)(?:维护者|管理员|个人账号)|(?:汇总|全部稿件).{0,12}(?:推送|发给|发送至)|\/(?:Users|home)\/[^/\s]+\//iu
 
 for (const file of htmlFiles) {
   const html = await readFile(file, 'utf8')
+  if (internalCopy.test(html)) throw new Error(`Review internal copy or a local path in ${file}`)
   if (html.includes('class="site-footer"') && !html.includes(`梁相 · v${releaseVersion} · MIT License`)) {
     mismatchedVersions.push(`${file}: footer is not v${releaseVersion}`)
   }
