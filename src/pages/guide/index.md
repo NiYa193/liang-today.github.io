@@ -3,7 +3,7 @@ layout: ../../layouts/MarkdownLayout.astro
 title: 安装指南
 description: 在 DeepSeek Harness Desktop 的插件市场安装梁相，或使用 Cmd / Web 命令行安装、升级和卸载。
 eyebrow: 安装指南
-aside: Desktop 优先用内置插件市场，无需安装 Node.js 或输入命令。当前公开版是 v2.0.0。
+aside: Desktop 优先用内置插件市场，无需安装 Node.js 或输入命令。当前公开版是 v2.0.1。
 sections:
   - href: '#desktop'
     label: Desktop 安装
@@ -36,7 +36,7 @@ sections:
 
 *安装后可在「梁相案牍 → 当前版本」核对版本。*
 
-新版本发布未满24小时，安装器可能仍选中旧版。需要立即安装2.0时，可在“添加插件”填写 `dsh-liangxiang@2.0.0`；命令行同样使用该精确版本。完成后到“梁相案牍 → 当前版本”核对；若应用提示等待期或策略确认，按提示处理。
+新版本发布未满24小时，安装器可能仍选中旧版。需要立即安装当前版本时，可在“添加插件”填写 `dsh-liangxiang@2.0.1`；命令行同样使用该精确版本。完成后到“梁相案牍 → 当前版本”核对；若应用提示等待期或策略确认，按提示处理。
 
 以上流程无需命令行、额外市场插件或索引配置。已有「发现」或社区市场入口时，同样搜索完整包名 `dsh-liangxiang`。
 
@@ -74,7 +74,7 @@ npx --yes @deepseek-ai/dsh web
 
 **从1.2升级到2.0**：首次启用在线钱包仅承接当天实际余香和不足一炷进度，不补历史已过期香火；此后香火与已到账收益跨日保留。启用后，同一身份请继续使用2.0及以上版本。尚未升级的1.2用户继续原日账玩法；离线香火不进入在线钱包或梁股。
 
-**定时上香（可选）**：在梁相案牍点击整格开关，右键夯或拉设置默认方向。默认关闭；满500炷后等10分钟尝试倾炉，23:59再尝试收尾。需DSH保持运行，浏览器可以关闭，手动上香优先。
+**定时上香（可选）**：在梁相案牍点击整格开关，右键夯或拉设置默认方向。默认关闭，可设 1–60 分钟间隔和每次炷数。全天速率按 24 小时计算，达到当日额度后暂停到次日。需DSH保持运行，浏览器可以关闭，手动上香优先。
 
 卸载同样在插件页面完成。卸载插件不会自动删除本机梁相账本；不要额外删除 DSH 的数据目录。
 
@@ -117,4 +117,4 @@ HTTP_PROXY="http://127.0.0.1:7890"
 
 仍未解决时，请到[插件仓库](https://github.com/liang-today/dsh-liangxiang/issues)提交 Issue。附上系统、DSH 版本和脱敏后的错误信息，不要提交 API key 或完整日志。
 
-当前公开版是 v2.0.0。发行包也可从 [GitHub Releases](https://github.com/liang-today/dsh-liangxiang/releases) 下载，例如 `dsh-liangxiang-2.0.0.tgz`。
+当前公开版是 v2.0.1。发行包也可从 [GitHub Releases](https://github.com/liang-today/dsh-liangxiang/releases) 下载，例如 `dsh-liangxiang-2.0.1.tgz`。
